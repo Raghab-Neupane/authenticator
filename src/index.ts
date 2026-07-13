@@ -2,7 +2,9 @@
 //structure :- 1) schema 2) model 3) middlewear 4) index.ts
 //public entry point for the all three services that are present
 
-import { AuthMiddleware } from "./middlewear";
+import { AuthMiddleware } from "./middleware";
+
+export { AuthMiddleware };
 
 export async function authenticate() {
     return await AuthMiddleware.authenticate();
