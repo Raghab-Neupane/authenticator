@@ -19,7 +19,7 @@ Most applications repeatedly implement the same authentication logic:
 
 * Check if the access token is expired
 * Refresh the token
-* Retry the failed request
+* Retry the failed requestso let
 * Handle invalid refresh tokens
 * Redirect users to login
 * Protect private routes
